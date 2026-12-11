@@ -1,0 +1,11 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    
+    
+    <Style TargetType="RadioButton" x:Key="DeviceButtonStyle">
+        <Setter Property="Background" Value="#101E34"/>
+        <Setter Property="BorderBrush" Value="#2D3C57"/>
+        <Setter Property="BorderThickness" Value="1"/>
+        <Setter Property="Margin" Value="3,2"/>
+    </Style>
+</ResourceDictionary>
