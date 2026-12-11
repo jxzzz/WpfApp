@@ -1,0 +1,26 @@
+﻿<Window x:Class="WpfApp2.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp2.Views"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterOwner"
+        Title="MainWindow" Height="450" Width="800">
+
+    <!-- 无边框设置 -->
+        <WindowChrome.WindowChrome>
+        <WindowChrome NonClientFrameEdges="None" UseAeroCaptionButtons="False"></WindowChrome>
+    </WindowChrome.WindowChrome>
+    <!-- 主窗口 背景渐变设置-->
+        <Window.Background>
+        <RadialGradientBrush Center="1,0.1" GradientOrigin="1, 0.1" RadiusX="0.9" RadiusY="0.9">
+            <GradientStop Color="#FF0F4D86" Offset="-1.5"/>
+            <GradientStop Color="#010C1D" Offset="2"/>
+        </RadialGradientBrush>
+    </Window.Background>
+    
+    <Grid>
+        
+    </Grid>
+</Window>
